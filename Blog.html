@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project cox.poly</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <header id="header-first">
+        <div>
+            <a href="presenter.html"> <img class="img-first" src="images/logo.png" alt=""></a>
+        </div>
+        
+        
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search..." id="searchInput">
+            <span class="clear-btn" onclick="clearInput()">×</span>
+            <i class="fa-solid fa-magnifying-glass search-btn"></i>
+        </div>
+
+        <nav id="navegation">
+            <a class="nave-head" href="presenter.html">Presenter</a>
+            <a class="nave-head" href="Home.html">Home</a>
+            <a class="nave-head" href="index.html">About</a>
+            <a class="nave-head" href="Course.html">Course</a>
+            <a class="nave-head" href="Blog.html">Blog</a>
+            <a class="nave-head" href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+
+    <h1 style="padding: 30px 0px 10px 30px;">Blog</h1>
+
+    <section class="cont-blog">
+            <div class="main-blog">
+                <img style="height: 200px; border-radius: 15px; object-fit: cover;"src="images/tec.jpg" alt="">
+                <h3 style="padding: 15px; color: rgb(113, 107, 107);"><u>Why choose technical education?</u></h3>
+                <p class="lst">In a rapidly changing world, technical education is essential for a quick career. Hands-on learning makes you skilled and self-reliant. Join technical education today to gain practical knowledge and succeed in the competitive job market.</p>
+                <button class="btn-coursc">Read More →</button>
+            </div>
+
+            <div class="main-blog">
+                <img style="height: 200px; border-radius: 15px; object-fit: cover;" src="images/web.jpg" alt="">
+                <h3 style="padding: 15px; color: rgb(113, 107, 107);"><u>Build a Career in Web Development</u></h3>
+                <p class="lst">Web development is a high-demand skill today. Starting with HTML and CSS, you can create amazing websites. With regular practice and guidance, you can become a professional developer and excel in freelancing or IT.</p>
+                <button class="btn-coursc">Read More →</button>
+            </div>
+
+            <div class="main-blog">
+                <img style="height: 200px; border-radius: 15px; object-fit: cover;" src="images/noa.webp" alt="">
+                <h3 style="padding: 10px; color: rgb(113, 107, 107);"><u>Computer Engineering and Modern Technology</u></h3>
+                <p style="font-size: 13px;" class="lst">Modern life depends on technology. Computer engineering teaches you software creation, hardware management, and AI. In this digital revolution, mastering this subject is the best way to build a technologically advanced, world-class career for yourself</p>
+                <button class="btn-coursc">Read More →</button>
+            </div>
+    </section>
+
+
+<script>
+    // ১. ইউজার বর্তমানে কোন পেজে আছেন তার নাম বের করা (যেমন: Home.html বা about.html)
+    const currentPath = window.location.pathname.split("/").pop();
+
+    // ২. মেনুর সবগুলো লিংক খুঁজে বের করা
+    const navLinks = document.querySelectorAll('.nave-head');
+
+    // ৩. লুপ চালিয়ে চেক করা কোন লিংকের সাথে বর্তমান পেজের নাম মিলছে
+    navLinks.forEach(link => {
+        // লিংকের href থেকে পেজের নাম নেওয়া
+        const linkPath = link.getAttribute('href');
+        
+        if (linkPath === currentPath) {
+            link.classList.add('active'); // মিল পাওয়া গেলে 'active' ক্লাস যোগ হবে
+        }
+    });
+</script>
+
+    
+</body>
+</html>

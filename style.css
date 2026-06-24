@@ -1,0 +1,700 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+body {
+    background-image: url(images/bgc.png);
+}
+
+
+/* nave-all-page */
+
+
+#header-first {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:4px 40px;
+    background-color: rgb(228, 218, 218);
+}
+
+
+.img-first {
+    height: 50px;
+}
+
+
+.search-box{
+    width:400px;
+    background:#eee;
+    border-radius:50px;
+    display:flex;
+    align-items:center;
+    padding:10px 15px;
+    gap:10px;
+}
+
+.search-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:18px;
+}
+
+.search-box i{
+    color:#555;
+    cursor:pointer;
+}
+
+.clear-btn{
+    font-size:20px;
+    cursor:pointer;
+    color:#555;
+}
+
+.search-btn{
+    color:#007bff;
+}
+
+
+#navegation {
+    display: flex;
+    gap: 20px;
+}
+
+
+.nave-head{
+    text-decoration:none;
+    position: relative;
+    padding-bottom: 4px;
+    color:blue;
+    transition:0.3s;
+}
+
+.nave-head:hover {
+    transform: scale(1.1);
+    color: rgb(185, 129, 129);
+}
+
+
+
+/* --- নতুন অংশ: আন্ডারলাইনের জন্য বেস স্টাইল --- */
+.nave-head::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px; /* আন্ডারলাইনের পুরুত্ব */
+    bottom: 0;
+    left: 0;
+    background-color: blue; /* আন্ডারলাইনের কালার */
+    transition: width 0.3s ease; /* অ্যানিমেশন এফেক্ট */
+}
+
+/* হোভার করলে আন্ডারলাইন বাম থেকে ডানে ছড়াবে */
+.nave-head:hover::after {
+    width: 100%;
+    background-color: rgb(185, 129, 129); /* হোভার কালারের সাথে ম্যাচ করার জন্য */
+}
+
+/* --- বর্তমান/একটিভ পেজের জন্য স্টাইল --- */
+.nave-head.active {
+    font-weight: bold; /* একটিভ পেজটি একটু গাঢ় দেখাবে */
+    color: blue; /* একটিভ পেজের টেক্সট কালার */
+}
+
+/* একটিভ পেজের নিচে আন্ডারলাইন সবসময় স্থায়ী থাকবে */
+.nave-head.active::after {
+    width: 100%;
+    background-color: blue;
+}
+
+
+
+/* index page*/
+
+
+
+/* .project {
+    align-items: center;
+    text-align: center;
+    background-image: url(image/bgf.jpg);
+    height: 535px;
+    position: relative;
+    background-repeat: no-repeat;
+} */
+
+
+
+/* Home page*/
+
+
+
+#first-section {
+    background-image: url(images/poly.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: center;
+    margin: 20px;
+}
+
+
+.name-institute {
+    padding-top: 150px;
+    text-align: center;
+    color: rgb(244, 111, 91);
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.detail {
+    padding-bottom: 20px;
+    text-align: center;
+    color: rgb(0, 255, 115);
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 20px;
+}
+
+#btn {
+    margin-bottom: 100px;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-top: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
+
+
+#footer-main {
+    background-color: antiquewhite;
+    margin: 5px 30px;
+}
+
+
+.footer-section {
+    display: flex;
+    padding-right: 90px;
+    justify-content: space-between;
+    height: 350px;
+}
+
+
+.footer-head {
+    padding: 25px;
+    size: 30px;
+    margin-top: 15px;
+}
+
+.footer-list {
+    padding-bottom: 5px;
+    cursor: pointer;
+}
+
+
+
+.map-image {
+    height: 200px;
+    padding-left: 20px;
+    max-width: 100%; /* মোবাইল স্ক্রিনে যাতে বাইরে চলে না যায় */
+    object-fit: cover; /* ইমেজ যাতে চ্যাপ্টা না হয়ে যায় */
+}
+
+
+/* presenter page */
+
+
+#present {
+    background-image: url(images/bgc.png);
+    margin: 10px;
+
+}
+
+.my-pres {
+    display: flex;
+    justify-content: space-between;
+}
+
+.text-pres {
+    padding-bottom: 30px;
+    padding-left: 130px;
+    padding-top: 90px;
+
+}
+
+.ny-name {
+    font-size: 70px;
+    padding-bottom: 10px;
+    color: rgb(110, 105, 105);
+}
+
+
+.contact-poin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 24px;
+    padding: 10px 0px;
+    flex-wrap: wrap;
+}
+
+.gmail {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    padding-bottom: 40px;
+}
+
+
+
+/* link style */
+.contact-poin a,
+.gmail a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* hover effect */
+.contact-poin a:hover,
+.gmail a:hover {
+    color: rgb(184, 102, 102);
+}
+
+/* icon একটু সুন্দর */
+.contact-poin i,
+.gmail i {
+    color: green;
+}
+
+
+
+
+/* about page*/
+
+
+
+.about-div {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(230, 219, 204);
+    margin: 5px 90px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+
+.first-about {
+    margin: 30px;
+    padding: 8px;
+    text-align: justify;
+    width: 450px;
+    font-size: 12px;
+}
+
+.btn-about {
+    padding: 7px;
+    background-color: aquamarine;
+    color: rgb(66, 68, 69);
+    border: 0.5px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-about:hover {
+    color: rgb(229, 136, 14);
+    transition: 0.3s;
+}
+
+
+.about-2 {
+    border: 0.5px solid aqua;
+    margin: 30px 0px;
+    text-align: center;
+    padding: 5px;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+
+.btn-about-2 {
+    display: flex;justify-content: center;
+    cursor: pointer;
+    margin: 8px 40%;
+    padding: 8px;
+    background-color: aquamarine;
+    color: rgb(66, 62, 62);
+    border: 0.5px solid rgb(1, 1, 1);
+    border-radius: 10px;
+}
+
+.teacher {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin:30px 190px;
+    border: 0.5px solid rgb(189, 189, 129);
+    border-radius: 10px;
+    width: 800px;
+    height: 300px;
+    background-color: rgb(219, 225, 230)
+}
+
+.teacher:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+
+.img-teacher {
+    height: 250px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    width: 300px;
+    padding-top: 20px;
+    border-radius: 20px;
+}
+
+
+.text-teach {
+    padding-top: 70px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+.text-name-tec {
+    font-size: 33px;
+    font-weight: bold;
+    padding-bottom: 15px;
+}
+
+
+.btn-botam {
+    padding: 10px 15px;
+    font-size: 15px;
+    background-color: rgb(84, 78, 70);
+    border-radius: 15px;
+    color: rgb(194, 194, 141);
+}
+
+
+
+/* couese page*/
+
+
+
+.course-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 0px 30px;
+    align-items: center;
+    text-align: center;
+}
+
+.deperment-all {
+    border: 1px solid red;
+    padding: 20px 0px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.779);
+    margin-bottom: 30px;
+    width: 380px;
+}
+
+.deperment-all:hover {
+    border: 1px solid blue;
+    transform: scale(1.05);
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+
+.btn-coursc {
+    cursor: pointer;
+    background-color: blue;
+    padding: 7px 10px;
+    margin-top: 15px;
+    color: azure;
+    border-radius: 10px;
+}
+
+.btn-coursc:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    background-color: rgb(116, 116, 193);
+}
+
+
+/* blog page */
+
+
+.cont-blog {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+    margin: auto;
+    padding: 10px 30px;
+    margin-bottom: 20px;
+}
+
+.main-blog {
+    border: 0.5px solid seagreen;
+    border-radius: 20px;
+    padding: 20px 15px;
+    background-color: rgb(230, 223, 223);
+    height: 460px;
+    width: 500px;
+}
+
+.lst {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444;
+    text-align: justify;
+}
+
+
+.main-blog:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    background-color: rgb(255, 255, 255);
+}
+
+
+
+/* contact page*/
+
+
+.container{
+    position:relative;
+    align-items: center;
+    justify-items: center;
+    padding: 100px 0px;
+    background:url(images/photo-1501785888041-af3ef285b470.jpg) no-repeat center/cover;
+}
+
+.form-box{
+    width:350px;
+    padding:30px;
+    border-radius:20px;
+    background: rgba(234, 229, 229, 0.1);
+    backdrop-filter: blur(15px);
+    border:1px solid rgba(255,255,255,0.3);
+    color:#000;
+}
+
+.hidden{
+    display:none;
+}
+
+.rgst{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-box{
+    position:relative;
+    margin:20px 0;
+}
+
+.input-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    outline:none;
+    background:transparent;
+    border-bottom:2px solid #000;
+}
+
+.input-box label{
+    position:absolute;
+    top:50%;
+    left:0;
+    transform:translateY(-50%);
+    transition:0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label{
+    top:-10px;
+    font-size:12px;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+}
+
+.btn{
+    width:100%;
+    padding:10px;
+    margin-top:20px;
+    border:none;
+    border-radius:10px;
+    background:#0b3d2e;
+    color:#fff;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#145c44;
+}
+
+.para{
+    text-align:center;
+    margin-top:15px;
+}
+
+a{
+    color:#0b3d2e;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+
+/* --- Responsive Media Queries --- */
+
+/* ট্যাবলেট এবং ছোট ল্যাপটপের জন্য (Max-width: 1024px) */
+@media (max-width: 1024px) {
+    #header-first {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .about-div {
+        flex-direction: column;
+        align-items: center;
+        margin: 5px 20px;
+    }
+
+    .teacher {
+        width: 90%;
+        margin: 20px auto;
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .course-detail {
+        flex-direction: column;
+    }
+
+    .deperment-all {
+        width: 100%;
+    }
+    .cont-blog {
+        flex-direction: column; /* কার্ডগুলো নিচে নিচে আসবে */
+        gap: 20px;
+    }
+
+    .main-blog {
+        width: 90%; /* মোবাইলে কার্ডের উইডথ একটু বাড়বে */
+        height: auto; /* কন্টেন্ট অনুযায়ী হাইট অ্যাডজাস্ট হবে */
+    }
+}
+
+/* মোবাইল ডিভাইসের জন্য (Max-width: 768px) */
+@media (max-width: 768px) {
+    .name-institute {
+        font-size: 30px;
+        padding-top: 80px;
+    }
+
+    .detail {
+        padding-left: 20px;
+        padding-right: 20px;
+        font-size: 16px;
+    }
+
+    #navegation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .my-pres {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .text-pres {
+        padding-left: 0;
+        padding-top: 40px;
+    }
+
+    .ny-name {
+        font-size: 45px;
+    }
+
+    .my-pres img {
+        margin-right: 0 !important;
+        height: 300px !important;
+        margin-top: 20px;
+    }
+
+    .footer-section {
+        flex-direction: column;
+        height: auto;
+        padding-right: 0;
+        text-align: center;
+    }
+
+    .name-11 img {
+        padding-left: 0;
+    }
+
+    .project h1 {
+        font-size: 60px !important;
+    }
+
+    .project h3 {
+        font-size: 30px !important;
+    }
+
+    .map-image {
+        height: auto;      /* মোবাইলে হাইট অটো হবে */
+        padding-left: 0;   /* মোবাইলে প্যাডিং বামে না রেখে মাঝখানে রাখা ভালো */
+        margin: 0 auto;
+        display: block;
+    }
+}
+
+/* খুব ছোট মোবাইলের জন্য (Max-width: 480px) */
+@media (max-width: 480px) {
+    .first-about {
+        width: 100%;
+    }
+
+    .btn-about-2 {
+        margin: 8px auto;
+    }
+
+    .input-box {
+        width: 100%;
+    }
+}

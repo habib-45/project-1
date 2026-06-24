@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cox's poly project</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <header id="header-first">
+        <div>
+            <a href="presenter.html"> <img class="img-first" src="images/logo.png" alt=""></a>
+        </div>
+        
+        
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search..." id="searchInput">
+            <span class="clear-btn" onclick="clearInput()">×</span>
+            <i class="fa-solid fa-magnifying-glass search-btn"></i>
+        </div>
+
+        <nav id="navegation">
+            <a class="nave-head" href="presenter.html">Presenter</a>
+            <a class="nave-head" href="index.html">Home</a>
+            <a class="nave-head" href="about.html">About</a>
+            <a class="nave-head" href="Course.html">Course</a>
+            <a class="nave-head" href="Blog.html">Blog</a>
+            <a class="nave-head" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+    <div id="present">
+        <div class="my-pres">
+            <div class="text-pres">
+                <h2 class="ny-name">Md Habibullah</h2>
+                <ul class="detail-me">
+                    <li><p style="font-size: 35px; padding: 3px; color: rgb(76, 91, 91);">Registration:1502376935</p></li>
+                    <li><p style="font-size: 35px; padding: 3px; color: rgb(76, 91, 91);;">Roll:885245</p></li>
+                    <li><p style="font-size: 35px; padding: 3px; color: rgb(76, 91, 91);;">Semester:5th</p></li>
+                    <li><p style="font-size: 35px; padding: 3px; color: rgb(76, 91, 91);;">Shift:1st</p></li>
+                    <li><p style="font-size: 35px; padding: 3px; color: rgb(76, 91, 91);;">Session:23-24</p></li>
+                </ul>
+            </div>
+            <div>
+                <img style="height: 450px; margin-right: 100px; border: 1px solid yellowgreen; border-radius: 15px;" src="images/me.png" alt="">
+            </div>
+        </div>
+        
+        <div class="contact-poin"> 
+            <span>Contact No:</span>
+        
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:01888496956">01888496956</a>
+        
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:01585285248">01585285248</a>
+        </div>
+        
+        <p class="gmail">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:habib885245@gmail.com">habib885245@gmail.com</a>
+        </p>
+            
+    </div>
+
+
+
+    <script>
+    // ১. ইউজার বর্তমানে কোন পেজে আছেন তার নাম বের করা (যেমন: Home.html বা about.html)
+    const currentPath = window.location.pathname.split("/").pop();
+
+    // ২. মেনুর সবগুলো লিংক খুঁজে বের করা
+    const navLinks = document.querySelectorAll('.nave-head');
+
+    // ৩. লুপ চালিয়ে চেক করা কোন লিংকের সাথে বর্তমান পেজের নাম মিলছে
+    navLinks.forEach(link => {
+        // লিংকের href থেকে পেজের নাম নেওয়া
+        const linkPath = link.getAttribute('href');
+        
+        if (linkPath === currentPath) {
+            link.classList.add('active'); // মিল পাওয়া গেলে 'active' ক্লাস যোগ হবে
+        }
+    });
+</script>
+    
+</body>
+</html>

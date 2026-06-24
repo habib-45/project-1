@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cox's poly project</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <header id="header-first">
+        <div>
+            <a href="presenter.html"> <img class="img-first" src="images/logo.png" alt=""></a>
+        </div>
+        
+        
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search..." id="searchInput">
+            <span class="clear-btn" onclick="clearInput()">×</span>
+            <i class="fa-solid fa-magnifying-glass search-btn"></i>
+        </div>
+
+        <nav id="navegation">
+            <a class="nave-head" href="presenter.html">Presenter</a>
+            <a class="nave-head" href="index.html">Home</a>
+            <a class="nave-head" href="about.html">About</a>
+            <a class="nave-head" href="Course.html">Course</a>
+            <a class="nave-head" href="Blog.html">Blog</a>
+            <a class="nave-head" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h1 style="padding: 30px;">Course</h1>
+        <div class="course-detail">
+            <div class="deperment-all">
+                <img style="height: 180px;" src="images/cst.jpg" alt="">
+                <h2 style="padding: 20px; color: rgb(59, 57, 57);">Computer Engineering</h2>
+                <p style="text-align: justify; padding: 0px 25px;">Computer engineering is the study of both hardware and software. It focuses on designing computer systems, processors, and programs that work together. Computer engineers build circuits, chips, and also write code to make devices run smoothly. In short, it connects electrical engineering with computer science to create modern technology.</p>
+                <button class="btn-coursc">Read More →</button>
+            </div> 
+            <div class="deperment-all">
+                <img style="height: 180px;" src="images/civil.avif" alt="">
+                <h2 style="padding: 20px; color: rgb(59, 57, 57);">Civil Engineering</h2>
+                <p style="text-align: justify; padding: 0px 25px;">Civil Engineering designs and constructs vital infrastructure such as roads, bridges, dams, and buildings. It ensures safety, durability, and sustainability while serving community needs. Civil engineers play a crucial role in shaping modern society by creating structures that support daily life and promote long-term development.</p>
+                <button class="btn-coursc">Read More →</button>
+            </div> 
+            <div class="deperment-all">
+                <img style="height: 180px;" src="images/electrical.jpg" alt="">
+                <h2 style="padding: 20px; color: rgb(59, 57, 57);">Electrical Engineering</h2>
+                <p style="text-align: justify; padding: 0px 25px;">Electrical Engineering studies electricity, electronics, and electromagnetism. It designs circuits, power systems, and communication devices. Engineers create motors, generators, and renewable energy solutions. This field powers industries, homes, and innovations, making modern life efficient and technologically advanced.</p>
+                <button class="btn-coursc">Read More →</button>
+            </div> 
+        </div><div class="course-detail">
+            <div class="deperment-all">
+                <img style="height: 180px;" src="images/food.avif" alt="">
+                <h2 style="padding: 20px; color: rgb(59, 57, 57);">Food Engineering</h2>
+                <p style="text-align: justify; padding: 0px 25px; font-size: 15px;">Food Engineering applies science and engineering principles to the production, processing, and preservation of food. It focuses on designing safe, efficient methods for packaging, storage, and distribution. Food engineers ensure quality, nutrition, and sustainability, making modern food systems reliable and accessible for communities worldwide.</p>
+                <button class="btn-coursc">Read More →</button>
+            </div> 
+            <div class="deperment-all">
+                <img style="height: 180px;" src="images/rac.jpg" alt="">
+                <h2 style="padding: 20px; color: rgb(59, 57, 57);">RAC Engineering</h2>
+                <p style="text-align: justify; padding: 0px 25px;font-size: 16px;">RAC Engineering focuses on designing and maintaining refrigeration and air conditioning systems. It ensures proper cooling, ventilation, and temperature control for homes, industries, and vehicles. Engineers in this field develop energy‑efficient solutions that improve comfort, preserve food, and support industrial processes worldwide.</p>
+                <button class="btn-coursc">Read More →</button>
+            </div> 
+            <div class="deperment-all">
+                <img style="height: 180px;" src="images/tore.png" alt="">
+                <h2 style="padding: 20px; color: rgb(59, 57, 57);">Tourism and Hospitality Management Engineering</h2>
+                <p style="text-align: justify; padding: 0px 25px;">Tourism and Hospitality Management covers travel, lodging, food services, and events. It ensures guest satisfaction and cultural exchange, while professionals manage hotels, resorts, and restaurants, supporting global development and enriching experiences.</p>
+                <button class="btn-coursc">Read More →</button>
+            </div> 
+        </div>
+    </section>
+
+    <script>
+    // ১. ইউজার বর্তমানে কোন পেজে আছেন তার নাম বের করা (যেমন: Home.html বা about.html)
+    const currentPath = window.location.pathname.split("/").pop();
+
+    // ২. মেনুর সবগুলো লিংক খুঁজে বের করা
+    const navLinks = document.querySelectorAll('.nave-head');
+
+    // ৩. লুপ চালিয়ে চেক করা কোন লিংকের সাথে বর্তমান পেজের নাম মিলছে
+    navLinks.forEach(link => {
+        // লিংকের href থেকে পেজের নাম নেওয়া
+        const linkPath = link.getAttribute('href');
+        
+        if (linkPath === currentPath) {
+            link.classList.add('active'); // মিল পাওয়া গেলে 'active' ক্লাস যোগ হবে
+        }
+    });
+</script>
+
+    
+</body>
+</html>

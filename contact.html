@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cox's poly project</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <header id="header-first">
+        <div>
+            <a href="presenter.html"> <img class="img-first" src="images/logo.png" alt=""></a>
+        </div>
+        
+        
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search..." id="searchInput">
+            <span class="clear-btn" onclick="clearInput()">×</span>
+            <i class="fa-solid fa-magnifying-glass search-btn"></i>
+        </div>
+
+        <nav id="navegation">
+            <a class="nave-head" href="presenter.html">Presenter</a>
+            <a class="nave-head" href="index.html">Home</a>
+            <a class="nave-head" href="about.html">About</a>
+            <a class="nave-head" href="Course.html">Course</a>
+            <a class="nave-head" href="Blog.html">Blog</a>
+            <a class="nave-head" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+    <div class="container">
+
+    <!-- Login Form -->
+    <div class="form-box" id="loginBox">
+        
+        <h2 class="rgst">Login</h2>
+
+        <div class="input-box">
+            <input type="email" required>
+            <label>Email</label>
+        </div>
+
+        <div class="input-box">
+            <input type="password" required>
+            <label>Password</label>
+        </div>
+
+        <div class="options">
+            <label><input type="checkbox"> Remember me</label>
+            <a href="#">Forgot Password?</a>
+        </div>
+
+        <button class="btn">Login</button>
+
+        <p class="para">Don't have an account? 
+            <a href="#" onclick="showRegister()">Register</a>
+        </p>
+    </div>
+
+    <!-- Register Form -->
+    <div class="form-box hidden" id="registerBox">
+        
+        <h2 class="rgst">Register</h2>
+
+        <div class="input-box">
+            <input type="text" required>
+            <label>Username</label>
+        </div>
+
+        <div class="input-box">
+            <input type="email" required>
+            <label>Email</label>
+        </div>
+
+        <div class="input-box">
+            <input type="password" required>
+            <label>Password</label>
+        </div>
+
+        <div class="options">
+            <label><input type="checkbox"> Agree to terms</label>
+        </div>
+
+        <button class="btn">Register</button>
+
+        <p class="para">Already have an account? 
+            <a href="#" onclick="showLogin()">Login</a>
+        </p>
+    </div>
+
+    </div>
+
+    <script>
+    function showRegister(){
+        document.getElementById("loginBox").classList.add("hidden");
+        document.getElementById("registerBox").classList.remove("hidden");
+    }
+
+    function showLogin(){
+        document.getElementById("registerBox").classList.add("hidden");
+        document.getElementById("loginBox").classList.remove("hidden");
+    }
+    </script>
+
+    <script>
+    // ১. ইউজার বর্তমানে কোন পেজে আছেন তার নাম বের করা (যেমন: Home.html বা about.html)
+    const currentPath = window.location.pathname.split("/").pop();
+
+    // ২. মেনুর সবগুলো লিংক খুঁজে বের করা
+    const navLinks = document.querySelectorAll('.nave-head');
+
+    // ৩. লুপ চালিয়ে চেক করা কোন লিংকের সাথে বর্তমান পেজের নাম মিলছে
+    navLinks.forEach(link => {
+        // লিংকের href থেকে পেজের নাম নেওয়া
+        const linkPath = link.getAttribute('href');
+        
+        if (linkPath === currentPath) {
+            link.classList.add('active'); // মিল পাওয়া গেলে 'active' ক্লাস যোগ হবে
+        }
+    });
+</script>
+
+  
+</body>
+</html>

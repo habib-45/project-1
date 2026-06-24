@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cox's poly project</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <header id="header-first">
+        <div>
+            <a href="presenter.html"> <img class="img-first" src="images/logo.png" alt=""></a>
+        </div>
+        
+        
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search..." id="searchInput">
+            <span class="clear-btn" onclick="clearInput()">×</span>
+            <i class="fa-solid fa-magnifying-glass search-btn"></i>
+        </div>
+
+        <nav id="navegation">
+            <a class="nave-head" href="presenter.html">Presenter</a>
+            <a class="nave-head" href="index.html">Home</a>
+            <a class="nave-head" href="about.html">About</a>
+            <a class="nave-head" href="Course.html">Course</a>
+            <a class="nave-head" href="Blog.html">Blog</a>
+            <a class="nave-head" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+    <section id="first-section">
+        <h1 class="name-institute">Cox's Bazar Polytechnic Institute</h1>
+        <p class="detail">The main campus includes two five storied building, one of them Administrative building which are accommodating Office, Library, Prayer room, IT centre, Language centre & 300 capacities Auditorium and another one consists of class rooms, workshops & laboratories.</p>
+        <button id="btn">Read More →</button>
+    </section>
+
+
+    <h1 style="padding-left: 40px; padding-top: 20px;color: rgb(181, 130, 130);">Footer</h1>
+
+    <footer id="footer-main">
+
+        <div class="footer-section">
+            <div class="name-11">
+                <h2 class="footer-head">Find Us</h2>
+                <img class="map-image" src="images/map.jpeg" alt="Location Map">
+                <div style="padding: 20px 40px; font-size: larger;">
+                    <i style="cursor: pointer;" class="fa-brands fa-square-facebook"></i>
+                    <i style="cursor: pointer;" class="fa-brands fa-youtube"></i>
+                    <i style="cursor: pointer;" class="fa-brands fa-square-instagram"></i>
+                    <i style="cursor: pointer;" class="fa-brands fa-github"></i>
+                    <i style="cursor: pointer;" class="fa-brands fa-square-whatsapp"></i>
+                </div>
+            </div>
+         <div class="name-12">
+                <h2 class="footer-head">Course</h2>
+
+                <ul>
+                    <li class="footer-list">Computer Engineering</li>
+                    <li class="footer-list">Civil Engineering</li>
+                    <li class="footer-list">Electrical Engineering</li>
+                    <li class="footer-list">Food Engineering</li>
+                    <li class="footer-list">RAC Engineering</li>
+                    <li class="footer-list">Tourism and Hospitality Management</li>
+                </ul>
+        </div>
+            <div class="name-13">
+                <h2 class="footer-head">Blog</h2>
+                <li><ul class="footer-list">How To Apply</ul></li>
+                <li><ul class="footer-list">Why Choosc</ul></li>
+                <li><ul class="footer-list">How To Develop</ul></li>
+            </div>
+        </div>
+        <h1 style="text-align: center; padding-bottom: 10px; color: rgb(225, 130, 14); size: 30px;">Developed by Md Habibullah</h1>
+        <p style="text-align: center; padding-bottom: 30px; color: rgb(33, 31, 29);">Date:22-04-2026</p>
+
+    </footer>
+
+
+    <script>
+    // ১. ইউজার বর্তমানে কোন পেজে আছেন তার নাম বের করা (যেমন: Home.html বা about.html)
+    const currentPath = window.location.pathname.split("/").pop();
+
+    // ২. মেনুর সবগুলো লিংক খুঁজে বের করা
+    const navLinks = document.querySelectorAll('.nave-head');
+
+    // ৩. লুপ চালিয়ে চেক করা কোন লিংকের সাথে বর্তমান পেজের নাম মিলছে
+    navLinks.forEach(link => {
+        // লিংকের href থেকে পেজের নাম নেওয়া
+        const linkPath = link.getAttribute('href');
+        
+        if (linkPath === currentPath) {
+            link.classList.add('active'); // মিল পাওয়া গেলে 'active' ক্লাস যোগ হবে
+        }
+    });
+</script>
+  
+</body>
+</html>
